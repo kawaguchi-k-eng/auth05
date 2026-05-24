@@ -3,6 +3,8 @@ import pdf from 'pdf-parse';
 
 import { createDocument } from '@/lib/actions/documents';
 
+export const dynamic = 'force-dynamic';
+
 const ALLOWED_FILE_TYPES = ['text/plain', 'application/pdf', 'text/markdown'];
 const MAX_FILE_SIZE_MB = 10;
 const MAX_FILE_SIZE_BYTES = MAX_FILE_SIZE_MB * 1024 * 1024;
